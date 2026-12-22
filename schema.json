@@ -1,0 +1,58 @@
+{
+  "exp_id": {
+    "type": "string",
+    "description": "run identifier: material, source sheet and worksheet row"
+  },
+  "source_sheet": {
+    "type": "string",
+    "description": "worksheet name"
+  },
+  "source_row": {
+    "type": "integer",
+    "description": "worksheet row (1-based)"
+  },
+  "voltage_V": {
+    "type": "number",
+    "description": "commanded arc voltage, V"
+  },
+  "wfs_setpoint": {
+    "type": "number",
+    "description": "commanded wire feed speed, in/min (confirmed by the authors; consistent with a mass-balance check)"
+  },
+  "travel_speed_mm_min": {
+    "type": "number",
+    "description": "commanded travel speed, mm/min"
+  },
+  "ctwd_mm": {
+    "type": "number",
+    "description": "contact tip-to-work distance, mm"
+  },
+  "h_mean_mm": {
+    "type": "number",
+    "description": "arithmetic mean height, mm: 316LSi, height-tool distance from a zero baseline at stations P1-P5; ER70S-6, 13 readings"
+  },
+  "h_var_mm2": {
+    "type": "number",
+    "description": "population variance of the same readings, mm^2"
+  },
+  "w_mean_mm": {
+    "type": "number",
+    "description": "mean width at half bead height (W2; columns AB, AH, AN, AT, AZ of the 316LSi workbook) over P1-P5, mm"
+  },
+  "aspect_ratio": {
+    "type": "number",
+    "description": "h_mean_mm / w_mean_mm"
+  },
+  "setting_conflict_with_STUDY1": {
+    "type": "boolean",
+    "description": "same height profile appears in STUDY-1 with different settings"
+  },
+  "condition_id": {
+    "type": "integer",
+    "description": "grouping key: identical V, WFS, TS, CTWD within one material"
+  },
+  "fold_id": {
+    "type": "integer",
+    "description": "cross-validation fold, 1-5"
+  }
+}
