@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it."
+title: "WAAM-Datasets: single-bead WAAM workbooks, evidence tiers and audit"
+authors:
+  - family-names: "Ebika"
+    given-names: "Bathlomew"
+# TODO: add all authors, version, date-released and the DOI after the Zenodo release
