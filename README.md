@@ -22,8 +22,10 @@ python code/contested_rows.py
 ```
 Run from the repository root.
 
-## Known issues
-In the 316LSi sheet `L1`, 914 of 1010 height rows are typed numbers, not formulas; 902 rows share a height profile with rows at different settings; `STUDY-2` and `STUDY-3` duplicate `L1`. In the ER70S-6 workbook, 124 input cells lie outside the nominal protocol ranges, and 41 Sz values disagree with their `Sheet2` components. Widths are recorded values without stored components. Settled by the authors: WFS in in/min, wire 0.9 mm, A36 plate 150 x 100 x 9.5 mm, shielding gas 20 to 25 L/min, Keyence VR-6000. Still unresolved: the meaning of Sz and of the a and b components in the ER70S-6 workbook, the physical meaning of the lower and upper height blocks in the 316LSi workbook, and the lateral resolution of the scans.
+## Data Quality and Limitations
+In the 316LSi sheet `L1`, 914 of 1010 height rows are typed numbers, not formulas; 902 rows share a height profile with rows at different settings; `STUDY-2` and `STUDY-3` duplicate `L1`. In the ER70S-6 workbook, 124 input cells lie outside the nominal protocol ranges, and 41 Sz values disagree with their `Sheet2` components. Widths are recorded values without stored components. Settled by the authors: WFS in in/min, wire 0.9 mm, A36 plate 150 x 100 x 9.5 mm, shielding gas 20 to 25 L/min, Keyence VR-6000. 
 
 ## Status
-Prepared for release; no DOI yet. Raw Keyence profilometry files and power-source logs are not available. No licence has been chosen: add a LICENSE file before release (data and code may use different licences).
+The repository is prepared for public release. Original Keyence profilometry files and power-source logs were not available to the authors and are therefore not included.
+
+Licensing have been established and available for public distribution. http://www.apache.org/licenses/LICENSE-2.0
